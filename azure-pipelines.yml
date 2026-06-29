@@ -5,7 +5,7 @@ trigger:
       - feature/*
   paths:
     include:
-      - end-to-end-project/all-code/*
+      - end-to-end-project/all-code/**
       - azure-pipelines.yml
 
 variables:
