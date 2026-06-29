@@ -3,7 +3,7 @@ terraform {
     resource_group_name  = "terraform-state-rg"
     storage_account_name = "tfdevafrah001"
     container_name       = "tfstate"
-    key                  = "dev.terraform.tfstate"
+    key                  = "dev_tfstate_key"
   }
 }
 
